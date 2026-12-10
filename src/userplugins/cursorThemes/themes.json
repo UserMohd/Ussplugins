@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "mochipeach",
+      "name": "Mochi Peach in Blanket",
+      "normal": "cursors/mochi-peach-normal.png",
+      "pointer": "cursors/mochi-peach-pointer.png",
+      "normalHotspot": [1, 1],
+      "pointerHotspot": [1, 1]
+    },
+    {
+      "id": "spideypool",
+      "name": "Spideypool Dance",
+      "normal": "cursors/spideypool-dance.ani"
+    }
+  ]
+}
